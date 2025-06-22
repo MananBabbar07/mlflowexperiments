@@ -1,1 +1,4 @@
+pandas
+numpy
+scikit-learn
 mlflow==2.5.0

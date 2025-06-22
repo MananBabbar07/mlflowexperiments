@@ -1,0 +1,7 @@
+
+
+MLFLOW_TRACKING_URI=https://dagshub.com/mananbabbar321/mlflowexperiments.mlflow \
+MLFLOW_TRACKING_USERNAME=mananbabbar321 \
+MLFLOW_TRACKING_PASSWORD=a69e107bfbcf6c77e58f3c7663a9d72b670d0cbb \
+python script.py
+a69e107bfbcf6c77e58f3c7663a9d72b670d0cbb

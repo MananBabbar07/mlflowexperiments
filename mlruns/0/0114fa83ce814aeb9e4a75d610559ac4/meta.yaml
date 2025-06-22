@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLFLOW/mlruns/0/0114fa83ce814aeb9e4a75d610559ac4/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0114fa83ce814aeb9e4a75d610559ac4
+run_name: defiant-lark-408
+run_uuid: 0114fa83ce814aeb9e4a75d610559ac4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1750615189939
+status: 1
+tags: []
+user_id: manan

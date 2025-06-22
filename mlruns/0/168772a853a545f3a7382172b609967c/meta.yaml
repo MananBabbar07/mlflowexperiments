@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLFLOW/mlruns/0/168772a853a545f3a7382172b609967c/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 168772a853a545f3a7382172b609967c
+run_name: bold-wren-955
+run_uuid: 168772a853a545f3a7382172b609967c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1750615016956
+status: 1
+tags: []
+user_id: manan
